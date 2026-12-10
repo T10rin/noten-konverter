@@ -1,10 +1,14 @@
 # Piano Note Converter
 
+<p align="center">
+<a href="https://t10rin.github.io/noten-konverter/"><img src="https://img.shields.io/badge/Noten--Konverter-öffnen-blue?style=for-the-badge"></a>
+</p>
+
 A small static website that converts piano notes (like `C4 D#4 E4`) into computer keyboard letters (like `t Y u`) and back. It is made for virtual pianos and games where you play songs with your keyboard.
 
 The whole thing is one file (`index.html`). No server, no build step, no dependencies. It runs fully in your browser, so it works on GitHub Pages out of the box.
 
-> **Heads up: this project is vibe coded.** It was built with AI help (Claude) and has not been reviewed line by line by a professional developer. It works for the cases listed below, but expect rough edges. Bug reports and fixes are welcome.
+> **Heads up: this project is vibe coded.** It was built with AI help (Claude) and has not been reviewed line by line by a professional developer. It works for the cases listed below, but expect rough edges.
 
 ## Features
 
@@ -102,4 +106,4 @@ You do not need Git or any command line.
 
 ## License
 
-No license has been chosen yet. Add one (for example MIT) if you want others to reuse the code.
+No license has been chosen.
